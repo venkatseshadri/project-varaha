@@ -1,0 +1,13 @@
+{
+  "strategyCode": "VAR",
+  "name": "Varaha",
+  "description": "Low-volatility theta strategy for Nifty weekly options using ATM straddle. Target ₹1,200/day with max loss ₹2,500.",
+  "version": "1.0.0",
+  "type": "theta",
+  "instruments": ["NIFTY"],
+  "market": "NSE_FO",
+  "entryTime": "09:20",
+  "exitTime": "15:30",
+  "days": ["MON", "TUE", "WED", "THU"],
+  "created": "2026-04-19"
+}
